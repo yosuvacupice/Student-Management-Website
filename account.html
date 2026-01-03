@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_top">
+                <h2>Comprehensive student management system</h2>
+            </div>
+            <div class="header_bottom">
+                <div class="header_bottom_part_1">
+                    <img src="assets/Student Management website  image link-images-11.jpg" alt="Logo" class="logo_image">
+                    <h2>Edu manage</h2>
+                </div>
+                <div class="header_bottom_part_2">
+                    <div>
+                        <ul>
+                            <li><a href="home.html">Home</a></li>
+                            <li><a href="dashboard.html">Dashboard</a></li>
+                            <li><a href="course.html">Course</a></li>
+                            <li><a href="sessions.html">Sessions</a></li>
+                            <li><a href="event.html">Events</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <i class="fa-regular fa-bell" id="header-icon"></i>
+                        <div id="header-icon-container">
+                            <button id="header-icon-container-close-btn">X</button>
+                            <p>Attendance Alert: <br> "Your attendance has fallen below 75%. Please attend upcoming classes regularly."</p>
+                            <p>Event Notification: <br> "Cultural Fest 2025 registrations are now open! Join before Nov 10th."</p>
+                        </div>
+                        <i class="ri-customer-service-2-fill"></i>
+                        <div class="header_bottom_part_2_flex" id="header-img">
+                            <img src="assets/header_profile_image.jpg" alt="header profile Image">
+                            <h2>Ravi</h2>
+                            <i class="ri-arrow-down-s-fill"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ===================== HEADER IMAGE POPUP ===================== -->
+    <div class="header_image_popup" id="header-image-popup">
+        <h2>My Profile</h2>
+        <ul>
+            <li><a href="account.html"><i class="ri-account-box-line"></i>Accounts</a></li>
+            <li><a href="home.html"><i class="ri-home-7-line"></i>Home</a></li>
+            <li><a href="dashboard.html"><i class="ri-account-box-line"></i>Dashboard</a></li>
+            <li><a href="event.html"><i class="ri-calendar-event-line"></i>Events</a></li>
+            <li><a href="dashboard.html"><i class="ri-bank-line"></i>Finance</a></li>
+        </ul>
+        <button onclick="window.location.href='logout.html'">Logout</button>
+    </div>
+
+    <!-- ====================== PERSONAL SECTION ==================== -->
+    <div class="personal_section">
+        <h2>My Account</h2>
+        <div class="personal_section_container">
+            <div class="personal_section_left">
+                <button class="myaccount_active_button" onclick="window.location.href='account.html'">Personal Information</button>
+                <button onclick="window.location.href='contact.html'">Contact Info</button>
+                <button onclick="window.location.href='password.html'">Password Manager</button>
+                <button onclick="window.location.href='logout.html'">Logout</button>
+            </div>
+            <div class="personal_section_right">
+                <div class="personal_section_flex">
+                    <div>
+                        <h2>First Name</h2>
+                        <input type="text" placeholder="" class="input_placeholder_change" data-input="John">
+                    </div>
+                    <div>
+                        <h2>Last Name</h2>
+                        <input type="text" placeholder="" class="coinput_placeholder_change" data-input="Wick">
+                    </div>
+                </div>
+                <div>
+                    <h2>E-mail</h2>
+                    <input type="email" placeholder="" class="input_placeholder_change" data-input="johnwick@gmail.com">
+                </div>
+                <div>
+                    <h2>Phone</h2>
+                    <input type="number" placeholder="" class="input_placeholder_change" data-input="958674849">
+                </div>
+                <div>
+                    <h2>Gender</h2>
+                    <input type="text" placeholder="" class="input_placeholder_change" data-input="Male">
+                </div>
+                <div>
+                    <button>Update Change</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_top_parts">
+                <img src="assets/Student Management website  image link-images-11.jpg" alt="Logo" class="logo_image">
+                <h2>Edu manage</h2>
+            </div>
+            <div class="footer_top_parts">
+                <h3>EduManage</h3>
+                <h4>Modern student management system for educational institutions.</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Home</h3>
+                <h4>Dashboard</h4>
+                <h4>Contact</h4>
+                <h4>About us</h4>
+                <h4>Event</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Support</h3>
+                <h4>Help Center</h4>
+                <h4>FAQ</h4>
+                <h4>Status</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Follow Us On :</h3>
+                <div>
+                    <i class="ri-youtube-fill"></i>
+                    <i class="ri-google-fill"></i>
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="fa-brands fa-square-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <h2>© 2025 EduManage. All rights reserved.</h2>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_top">
+                <h2>Comprehensive student management system</h2>
+            </div>
+            <div class="header_bottom">
+                <div class="header_bottom_part_1">
+                    <img src="assets/Student Management website  image link-images-11.jpg" alt="Logo" class="logo_image">
+                    <h2>Edu manage</h2>
+                </div>
+                <div class="header_bottom_part_2">
+                    <div>
+                        <ul>
+                            <li><a href="home.html">Home</a></li>
+                            <li><a href="dashboard.html" class="header_link_active">Dashboard</a></li>
+                            <li><a href="course.html">Course</a></li>
+                            <li><a href="sessions.html">Sessions</a></li>
+                            <li><a href="event.html">Events</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <i class="fa-regular fa-bell" id="header-icon"></i>
+                        <div id="header-icon-container">
+                            <button id="header-icon-container-close-btn">X</button>
+                            <p>Attendance Alert: <br> "Your attendance has fallen below 75%. Please attend upcoming classes regularly."</p>
+                            <p>Event Notification: <br> "Cultural Fest 2025 registrations are now open! Join before Nov 10th."</p>
+                        </div>
+                        <i class="ri-customer-service-2-fill"></i>
+                        <div class="header_bottom_part_2_flex" id="header-img">
+                            <img src="assets/header_profile_image.jpg" alt="header profile Image">
+                            <h2>Ravi</h2>
+                            <i class="ri-arrow-down-s-fill"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ===================== HEADER IMAGE POPUP ===================== -->
+    <div class="header_image_popup" id="header-image-popup">
+        <h2>My Profile</h2>
+        <ul>
+            <li><a href="account.html"><i class="ri-account-box-line"></i>Accounts</a></li>
+            <li><a href="home.html"><i class="ri-home-7-line"></i>Home</a></li>
+            <li><a href="dashboard.html"><i class="ri-account-box-line"></i>Dashboard</a></li>
+            <li><a href="event.html"><i class="ri-calendar-event-line"></i>Events</a></li>
+            <li><a href="dashboard.html"><i class="ri-bank-line"></i>Finance</a></li>
+        </ul>
+        <button onclick="window.location.href='logout.html'">Logout</button>
+    </div>
+
+    <!-- ===================== DASHBOARD CONTAINER ===================== -->
+    <section class="dashboard_container_1" id="dashboard-container-1">
+        <div class="dashboard_container_1_left">
+            <div>
+                <h2>Edu Track</h2>
+            </div>
+            <div>
+                <button class="dashboard_container_1_active_button open-dashboard-container"><i class="ri-account-box-line"></i>Dashboard</button>
+            </div>
+            <div>
+                <button onclick="window.location.href='course.html'"><i class="ri-graduation-cap-line"></i>My Courses</button>
+            </div>
+            <div>
+                <button onclick="window.location.href='sessions.html'"><i class="ri-calendar-check-line"></i>Schedule</button>
+            </div>
+            <div>
+                <button class="open-attendance-container"><i class="ri-hand-coin-line"></i>Attendance</button>
+            </div>
+            <div>
+                <button class="open-assignment-container"><i class="ri-pass-valid-line"></i>Assignments</button>
+            </div>
+            <div>
+                <button class="open-finance-container"><i class="ri-funds-box-line"></i>Finance Details</button>
+            </div>
+            <div>
+                <button class="open-exam-container"><i class="ri-contract-line"></i>Exam and Grades</button>
+            </div>
+            <div class="dashboard_left_flex">
+                <div>
+                    <img src="assets/header_profile_image.jpg" alt="Dashboard Left Image">
+                </div>
+                <div>
+                    <h3>Mikejohn</h3>
+                    <p>Mike@gmail.com</p>
+                </div>
+            </div>
+            <div>
+                <button onclick="window.location.href='index.html'">Logout</button>
+            </div>
+        </div>
+        <div class="dashboard_container_1_right">
+            <div class="dashboard_container_1_right_part_1">
+                <div>
+                    <h2>Hello, Alex!</h2>
+                    <h3>Here's what's happening with your studies today.</h3>
+                </div>
+                <div class="section_1_placeholder" id="section-1-placeholder-change">
+                    <input type="text" placeholder="Search Information">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <!-- ===================== DASHBOARD RIGHT PART 2 ===================== -->
+            <section class="dashboard_container_1_right_part_2">
+                <div class="section_3_blog">
+                    <div>
+                        <i class="ri-government-line"></i>
+                        <h4>+2 new</h4>
+                    </div>
+                    <div>
+                        <h2>6</h2>
+                        <p>Current</p>
+                        <h3>Courses in Progress</h3>
+                    </div>
+                </div>
+                <div class="section_3_blog">
+                    <div>
+                        <i class="ri-time-line"></i>
+                        <h4>Total</h4>
+                    </div>
+                    <div>
+                        <h2>85%</h2>
+                        <p>Current</p>
+                        <h3>Attendance Rate</h3>
+                    </div>
+                </div>
+                <div class="section_3_blog">
+                    <div>
+                        <i class="ri-star-line"></i>
+                        <h4>+0.2</h4>
+                    </div>
+                    <div>
+                        <h2>3.8</h2>
+                        <p>Current</p>
+                        <h3>CGPA</h3>
+                    </div>
+                </div>
+                <div class="section_3_blog">
+                    <div>
+                        <i class="ri-check-line"></i>
+                        <h4>2 Pending</h4>
+                    </div>
+                    <div>
+                        <h2>12</h2>
+                        <p>Current</p>
+                        <h3>Completed Tasks</h3>
+                    </div>
+                </div>
+            </section>
+            <!-- ===================== DASHBOARD RIGHT PART 3 ===================== -->
+            <section class="dashboard_container_1_right_part_3">
+                <div>
+                    <h2>Cureent Courses</h2>
+                    <h3>View All</h3>
+                </div>
+                <div class="dashboard_container_1_right_part_3_container">
+                    <div class="dashboard_container_1_right_part_3_container_left">
+                        <div class="dashboard_container_1_right_part_3_container_left_card">
+                            <div>
+                                <img src="assets/section_4_image_1.png" alt="Course Image">
+                            </div>
+                            <div>
+                                <h3>Advanced Algorithms</h3>
+                                <p>Prof. Sarah Jenkins · Mon, Wed 10:00 AM</p>
+                                <div class="dashboard_container_1_right_part_3_container_left_card_progress">
+                                    <span style="width:75%"></span>
+                                </div>
+                                <small>75%</small>
+                            </div>
+                        </div>
+                        <div class="dashboard_container_1_right_part_3_container_left_card">
+                            <div>
+                                <img src="assets/section_4_image_2.png" alt="Course Image">
+                            </div>
+                            <div>
+                                <h3>Database Systems</h3>
+                                <p>Prof. Michael Chen · Tue, Thu 02:00 PM</p>
+                                <div class="dashboard_container_1_right_part_3_container_left_card_progress">
+                                    <span style="width:75%"></span>
+                                </div>
+                                <small>75%</small>
+                            </div>
+                        </div>
+                        <div class="dashboard_container_1_right_part_3_container_left_card">
+                            <div>
+                                <img src="assets/section_4_image_3.png" alt="Course Image">
+                            </div>
+                            <div>
+                                <h3>User Interface Design</h3>
+                                <p>Prof. Emily Ross · Fri 09:00 AM</p>
+                                <div class="dashboard_container_1_right_part_3_container_left_card_progress">
+                                    <span style="width:75%"></span>
+                                </div>
+                                <small>75%</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="section_4_part_2">
+                        <h2>Today's Schedule</h2>
+                        <div class="section_4_schedule_item">
+                            <span class="section_4_time section_4_green">09:00 AM - 10:30 AM</span>
+                            <h4>UI Design Workshop</h4>
+                            <p><i class="ri-map-pin-2-line"></i>Room 302, Design Wing</p>
+                        </div>
+                        <div class="section_4_schedule_item">
+                            <span class="section_4_time section_4_blue">09:00 AM - 10:30 AM</span>
+                            <h4>Database Lab</h4>
+                            <p><i class="ri-map-pin-2-line"></i>Computer Lab 4</p>
+                        </div>
+                        <div class="section_4_schedule_item">
+                            <span class="section_4_time section_4_gray">02:00 PM - 03:30 PM</span>
+                            <h4>Lunch Break</h4>
+                            <p><i class="ri-cup-line"></i>Cafeteria</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!-- ===================== DASHBOARD CONTAINER 2 ===================== -->
+    <section class="dashboard_container_2" id="dashboard-container-2">
+        <div class="dashboard_container_2_left">
+            <h2>Academic Performance</h2>
+            <h3>Your average grades over the last semester</h3>
+            <img src="assets/section_5_background_image.png" alt="Dashboard Container 2 Image">
+        </div>
+        <div class="dashboard_container_2_right">
+            <div class="section_4_part_3">
+                <h2>Assignments Due</h2>
+                <div class="section_4_assignment">
+                    <h4>Algorithm Analysis Report</h4>
+                    <p>Due in 2 days</p>
+                    <span class="section_4_tag section_4_red">High</span>
+                </div>
+                <button class="section_4_submit_btn">Submit now</button>
+                <div class="section_4_assignment">
+                    <h4>UX Case Study</h4>
+                    <p>Due in 2 days</p>
+                    <span class="section_4_tag section_4_yellow">Medium</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===================== ATTENDANCE CONTAINER ===================== -->
+    <section class="dashboard_container_1" id="attendance-container">
+        <div class="dashboard_container_1_left">
+            <div>
+                <h2>Edu Track</h2>
+            </div>
+            <div>
+                <button class="open-dashboard-container"><i class="ri-account-box-line"></i>Dashboard</button>
+            </div>
+            <div>
+                <button onclick="window.location.href='course.html'"><i class="ri-graduation-cap-line"></i>My Courses</button>
+            </div>
+            <div>
+                <button onclick="window.location.href='sessions.html'"><i class="ri-calendar-check-line"></i>Schedule</button>
+            </div>
+            <div>
+                <button class="dashboard_container_1_active_button open-attendance-container"><i class="ri-hand-coin-line"></i>Attendance</button>
+            </div>
+            <div>
+                <button class="open-assignment-container"><i class="ri-pass-valid-line"></i>Assignments</button>
+            </div>
+            <div>
+                <button class="open-finance-container"><i class="ri-funds-box-line"></i>Finance Details</button>
+            </div>
+            <div>
+                <button class="open-exam-container"><i class="ri-contract-line"></i>Exam and Grades</button>
+            </div>
+            <div class="dashboard_left_flex">
+                <div>
+                    <img src="assets/header_profile_image.jpg" alt="Dashboard Left Image">
+                </div>
+                <div>
+                    <h3>Mikejohn</h3>
+                    <p>Mike@gmail.com</p>
+                </div>
+            </div>
+            <div>
+                <button onclick="window.location.href='index.html'">Logout</button>
+            </div>
+        </div>
+        <div class="dashboard_container_1_right">
+            <div class="dashboard_container_1_right_part_1">
+                <div>
+                    <h2>Attendance Record</h2>
+                    <h3>Here's what's happening with your Attendance today.</h3>
+                </div>
+                <div class="section_1_placeholder" id="section-1-placeholder-change">
+                    <input type="text" placeholder="Search Information">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <!-- ===================== ATTENDANCE CONTAINER ===================== -->
+            <div class="attendance_container">
+                <div class="attendance_left">
+                    <h2>Attendance Overview</h2>
+                    <h3>Overall attendance rate</h3>
+                    <div class="attendance_left_circle_progress">
+                        <div class="attendance_left_circle_inner">
+                            <h4>90%</h4>
+                            <p>Overall</p>
+                        </div>
+                    </div>
+                    <div class="attendance_left_bar_chart">
+                        <div class="attendance_left_bar b1"></div>
+                        <div class="attendance_left_bar b2"></div>
+                        <div class="attendance_left_bar b3"></div>
+                        <div class="attendance_left_bar b4"></div>
+                    </div>
+                    <h2>Average</h2>
+                    <h2>Attendance</h2>
+                </div>
+                <div class="attendance_right">
+                    <div class="attendance_right_top">
+                        <div class="attendance_right_top_part_1">
+                            <h2>Excellent</h2>
+                            <div class="attendance_right_top_part_1_box">
+                                <div>
+                                    <i class="ri-check-line"></i>
+                                    <h3>Weekly 5days</h3>
+                                    <h2>4 Days</h2>
+                                    <h3>Days Present</h3>
+                                </div>
+                                <div>
+                                    <i class="ri-close-line"></i>
+                                    <h3>Weekly 5days</h3>
+                                    <h2>1 Days</h2>
+                                    <h3>Days Absent</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="attendance_right_top_part_2">
+                            <h2>semester</h2>
+                            <p>Choose Calendar</p>
+                            <h3>2024 - 2025<i class="ri-arrow-down-s-line"></i></h3>
+                            <div class="attendance_right_top_part_2_box">
+                                <i class="ri-check-line"></i>
+                                <h3>Overall Semester</h3>
+                                <h2>170D out of 180D</h2>
+                                <div class="attendance_right_circle_progress">
+                                    <div class="attendance_right_circle_inner">
+                                        <h4>90%</h4>
+                                        <p>Overall</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="attendance_right_bottom">
+                        <h2>Recent Absences</h2>
+                        <div class="attendance_right_bottom_container">
+                            <div>
+                                <img src="assets/attendance_image_1.png" alt="Attendance Image">
+                                <div>
+                                    <h3>Sick Leave</h3>
+                                    <p>Medical cert. submitted</p>
+                                </div>
+                            </div>
+                            <div>
+                                <img src="assets/attendance_image_2.png" alt="Attendance Image">
+                                <div>
+                                    <h3>Late Arrival</h3>
+                                    <p>Traffic delay (15 mins)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== ASSIGNMENTS CONTAINER ===================== -->
+    <section class="dashboard_container_1" id="assignment-container">
+        <div class="dashboard_container_1_left">
+            <div>
+                <h2>Edu Track</h2>
+            </div>
+            <div>
+                <button  class="open-dashboard-container"><i class="ri-account-box-line"></i>Dashboard</button>
+            </div>
+            <div>
+                <button onclick="window.location.href='course.html'"><i class="ri-graduation-cap-line"></i>My Courses</button>
+            </div>
+            <div>
+                <button onclick="window.location.href='sessions.html'"><i class="ri-calendar-check-line"></i>Schedule</button>
+            </div>
+            <div>
+                <button class="open-attendance-container"><i class="ri-hand-coin-line"></i>Attendance</button>
+            </div>
+            <div>
+                <button class="dashboard_container_1_active_button open-assignment-container"><i class="ri-pass-valid-line"></i>Assignments</button>
+            </div>
+            <div>
+                <button class="open-finance-container"><i class="ri-funds-box-line"></i>Finance Details</button>
+            </div>
+            <div>
+                <button class="open-exam-container"><i class="ri-contract-line"></i>Exam and Grades</button>
+            </div>
+            <div class="dashboard_left_flex">
+                <div>
+                    <img src="assets/header_profile_image.jpg" alt="Dashboard Left Image">
+                </div>
+                <div>
+                    <h3>Mikejohn</h3>
+                    <p>Mike@gmail.com</p>
+                </div>
+            </div>
+            <div>
+                <button onclick="window.location.href='index.html'">Logout</button>
+            </div>
+        </div>
+        <div class="dashboard_container_1_right">
+            <div class="dashboard_container_1_right_part_1">
+                <div>
+                    <h2>Assignments Details Overview</h2>
+                    <h3>Here's what's happening with your Assignments today.</h3>
+                </div>
+                <div class="section_1_placeholder" id="section-1-placeholder-change">
+                    <input type="text" placeholder="Search Information">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <!-- ===================== ASSIGNMENTS CONTAINER ===================== -->
+            <div class="assignment_container">
+                <div class="assignment_part_1">
+                    <div class="assignment_part_1_top">
+                        <h3>Due Tomorrow</h3>
+                        <h2>Calculus Problem Set 4</h2>
+                        <p>Mathematics • Mr. Smith</p>
+                        <div>
+                            <img src="assets/sessions_profile_image_1.jpg" alt="Assignment Profile Image">
+                            <img src="assets/sessions_profile_image_3.jpg" alt="Assignment Profile Image">
+                            <p>+2 classmates working</p>
+                        </div>
+                        <div class="assignment_part_1_top_flex">
+                            <h4>11:59 PM</h4>
+                            <button>Submit</button>
+                        </div>
+                    </div>
+                    <div class="assignment_part_1_bottom">
+                        <div>
+                            <h3>Submitted</h3>
+                            <i class="ri-check-line"></i>
+                        </div>
+                        <h2>Physics Lab Report</h2>
+                        <p>Physics • Dr. Brown</p>
+                        <img src="assets/assigmnet_word_image.png" alt="Assignment Word Image">
+                    </div>
+                </div>
+                <div class="assignment_part_2">
+                    <div class="assignment_part_2_top">
+                        <h3>Due in 3 Days</h3>
+                        <h2>Modern History Essay</h2>
+                        <p>History • Ms. DavisHistory • Ms. Davis</p>
+                        <h4>+2 classmates working</h4>
+                        <div class="assignment_part_2_top_flex">
+                            <div>
+                                <img src="assets/assignment_pdf_image.png" alt="PDF Image">
+                                <h3>PDF Required</h3>
+                            </div>
+                            <button>Continue</button>
+                        </div>
+                    </div>
+                    <div class="assignment_part_2_bottom">
+                        <div>
+                            <h3>Submitted</h3>
+                            <i class="ri-check-line"></i>
+                        </div>
+                        <h2>Physics Lab Report</h2>
+                        <p>Physics • Dr. Brown</p>
+                        <img src="assets/assigmnet_word_image.png" alt="Word Image">
+                        <div class="assignment_part_2_bottom_flex">
+                            <h3><i class="ri-calendar-line"></i>Oct 24</h3>
+                            <h4>Grading...</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="assignment_part_3">
+                    <h2>Reports</h2>
+                    <div class="assignment_part_3_circle">
+                        <div class="assignment_part_3_inner">
+                            <h4>Assignment</h4>
+                            <p>Percentage</p>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>Submitted Precentage</h3>
+                        <div class="assignment_part_3_progress_bar">
+                            <div class="assignment_part_3_progress">
+                                <span style="width: 70%;"></span>
+                            </div>
+                            <div>
+                                <h4>70%</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>Due Previous Week Precentage</h3>
+                        <div class="assignment_part_3_progress_bar">
+                            <div class="assignment_part_3_progress">
+                                <span style="width: 15%;"></span>
+                            </div>
+                            <div>
+                                <h4>15%</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3>Today Pending Precentage</h3>
+                        <div class="assignment_part_3_progress_bar">
+                            <div class="assignment_part_3_progress">
+                                <span style="width: 15%;"></span>
+                            </div>
+                            <div>
+                                <h4>15%</h4>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="assignment_part_3_bar_chart">
+                        <div class="assignment_part_3_bar b1"></div>
+                        <div class="assignment_part_3_bar b2"></div>
+                        <div class="assignment_part_3_bar b3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FINANCE CONTAINER ===================== -->
+    <section class="dashboard_container_1" id="finance-container">
+        <div class="dashboard_container_1_left">
+            <div>
+                <h2>Edu Track</h2>
+            </div>
+            <div>
+                <button class="open-dashboard-container"><i class="ri-account-box-line"></i>Dashboard</button>
+            </div>
+            <div>
+                <button onclick="window.location.href='course.html'"><i class="ri-graduation-cap-line"></i>My Courses</button>
+            </div>
+            <div>
+                <button onclick="window.location.href='sessions.html'"><i class="ri-calendar-check-line"></i>Schedule</button>
+            </div>
+            <div>
+                <button class="open-attendance-container"><i class="ri-hand-coin-line"></i>Attendance</button>
+            </div>
+            <div>
+                <button class="open-assignment-container"><i class="ri-pass-valid-line"></i>Assignments</button>
+            </div>
+            <div>
+                <button class="dashboard_container_1_active_button open-finance-container"><i class="ri-funds-box-line"></i>Finance Details</button>
+            </div>
+            <div>
+                <button class="open-exam-container"><i class="ri-contract-line"></i>Exam and Grades</button>
+            </div>
+            <div class="dashboard_left_flex">
+                <div>
+                    <img src="assets/header_profile_image.jpg" alt="Dashboard Left Image">
+                </div>
+                <div>
+                    <h3>Mikejohn</h3>
+                    <p>Mike@gmail.com</p>
+                </div>
+            </div>
+            <div>
+                <button onclick="window.location.href='index.html'">Logout</button>
+            </div>
+        </div>
+        <div class="dashboard_container_1_right">
+            <div class="dashboard_container_1_right_part_1">
+                <div>
+                    <h2>Finanacial Transaction Details</h2>
+                    <h3>Here's what's happening with your Financial year.</h3>
+                </div>
+                <div class="section_1_placeholder" id="section-1-placeholder-change">
+                    <input type="text" placeholder="Search Information">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <!-- ===================== FINANCE CONTAINER ===================== -->
+            <div class="finance_container">
+                <div class="finance_top">
+                    <div class="finance_top_left">
+                        <p>Total Outstanding</p>
+                        <h2>$1,250.00</h2>
+                        <p>Due By:Now 15, 2024</p>
+                        <div>
+                            <h3>Total Semester Fee</h3>
+                            <h4>$5,000.00</h4>
+                        </div>
+                        <div>
+                            <h3>Paid Amount</h3>
+                            <h5>-$3,750.00</h5>
+                        </div>
+                    </div>
+                    <div class="finance_top_right">
+                        <div class="finance_top_right_card">
+                            <div class="finance_top_right_header">
+                                <h3>Total : 50,000</h3>
+                                <div class="finance_top_right_calendar">
+                                <label>Choose Calendar</label>
+                                <select>
+                                    <option>2024 - 2025</option>
+                                </select>
+                                </div>
+                            </div>
+                            <div class="finance_top_right_chart">
+                                <div class="finance_top_right_y">
+                                    <span>50k</span>
+                                    <span>30k</span>
+                                    <span>3k</span>
+                                    <span>2k</span>
+                                    <span>1k</span>
+                                </div>
+                                <div class="finance_top_right_graph">
+                                <svg class="finance_top_right_svg"
+                                    viewBox="0 0 500 200"
+                                    preserveAspectRatio="none">
+                                    <line x1="0" y1="40" x2="500" y2="40" />
+                                    <line x1="0" y1="80" x2="500" y2="80" />
+                                    <line x1="0" y1="120" x2="500" y2="120" />
+                                    <line x1="0" y1="160" x2="500" y2="160" />
+                                    <polyline
+                                    points="0,150 80,110 160,130 240,60 320,120 400,60 500,150"
+                                    fill="none"
+                                    stroke="#0a45ff"
+                                    stroke-width="5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    />
+                                    <circle cx="80" cy="110" r="8" fill="#2ecc71" />
+                                    <circle cx="240" cy="60" r="8" fill="#0a45ff" />
+                                    <circle cx="400" cy="60" r="8" fill="#f1c40f" />
+                                </svg>
+                                </div>
+                            </div>
+                            <div class="finance_top_right_x">
+                                <span>Week 1</span>
+                                <span>Week 2</span>
+                                <span>Week 3</span>
+                                <span>Week 4</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="finance_bottom">
+                    <div>
+                        <h2>Recent Transactions</h2>
+                        <h3>Download Statements<i class="ri-download-cloud-line"></i></h3>
+                    </div>
+                    <div class="finamce_bottom_blog finamce_bottom_blog_active">
+                        <h3>Date</h3>
+                        <h3>Description</h3>
+                        <h3>Status</h3>
+                        <h3>Amount</h3>
+                    </div>
+                    <div class="finamce_bottom_blog">
+                        <h3>Oct 01, 2024</h3>
+                        <h3>Tuition Fee - Installment 2</h3>
+                        <p>paid</p>
+                        <h3>$1,250.00</h3>
+                    </div>
+                    <div class="finamce_bottom_blog">
+                        <h3>Sep 15, 2024</h3>
+                        <h3>Library Fine - Late Return</h3>
+                        <p>paid</p>
+                        <h3>$15.00</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- ===================== EXAM CONTAINER ===================== -->
+    <section class="dashboard_container_1" id="exam-container">
+        <div class="dashboard_container_1_left">
+            <div>
+                <h2>Edu Track</h2>
+            </div>
+            <div>
+                <button class="open-dashboard-container"><i class="ri-account-box-line"></i>Dashboard</button>
+            </div>
+            <div>
+                <button onclick="window.location.href='course.html'"><i class="ri-graduation-cap-line"></i>My Courses</button>
+            </div>
+            <div>
+                <button onclick="window.location.href='sessions.html'"><i class="ri-calendar-check-line"></i>Schedule</button>
+            </div>
+            <div>
+                <button class="open-attendance-container"><i class="ri-hand-coin-line"></i>Attendance</button>
+            </div>
+            <div>
+                <button class="open-assignment-container"><i class="ri-pass-valid-line"></i>Assignments</button>
+            </div>
+            <div>
+                <button class="open-finance-container"><i class="ri-funds-box-line"></i>Finance Details</button>
+            </div>
+            <div>
+                <button class="dashboard_container_1_active_button open-exam-container"><i class="ri-contract-line"></i>Exam and Grades</button>
+            </div>
+            <div class="dashboard_left_flex">
+                <div>
+                    <img src="assets/header_profile_image.jpg" alt="Dashboard Left Image">
+                </div>
+                <div>
+                    <h3>Mikejohn</h3>
+                    <p>Mike@gmail.com</p>
+                </div>
+            </div>
+            <div>
+                <button onclick="window.location.href='index.html'">Logout</button>
+            </div>
+        </div>
+        <div class="dashboard_container_1_right">
+            <div class="dashboard_container_1_right_part_1">
+                <div>
+                    <h2>Hello, Alex! </h2>
+                    <h3>Here's what's happening with your Exam and Grades.</h3>
+                </div>
+                <div class="section_1_placeholder" id="section-1-placeholder-change">
+                    <input type="text" placeholder="Search Information">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <!-- ===================== EXAM CONTAINER ===================== -->
+            <div class="exam_container">
+                <div class="exam_part_1">
+                    <div class="exam_part_1_blog">
+                        <h3>Upcoming Evaluations</h3>
+                        <h2>3</h2>
+                        <p>Future</p>
+                        <h4>Current Update</h4>
+                    </div>
+                    <div class="exam_part_1_blog">
+                        <h3>Completed Evaluations</h3>
+                        <h2>5</h2>
+                        <p>Past</p>
+                        <h4>Final Update</h4>
+                    </div>
+                    <div class="exam_part_1_blog">
+                        <h3>Highest Grade</h3>
+                        <h2>8/10</h2>
+                        <p>Till now</p>
+                        <h4>Final Update</h4>
+                    </div>
+                    <div class="exam_part_1_blog">
+                        <h3>Overall Precentage</h3>
+                        <h2>90%</h2>
+                        <p>Overall</p>
+                        <h4>Final Update</h4>
+                    </div>
+                </div>
+                <div class="exam_part_2">
+                    <div class="exam_part_2_left">
+                        <div>
+                            <h2>Upcoming Evaluations</h2>
+                            <h3>View All</h3>
+                        </div>
+                        <div class="exam_part_2_left_blog">
+                            <div>
+                                <img src="assets/section_4_image_1.png" alt="Exam image">
+                            </div>
+                            <div>
+                                <h2>Advanced Algorithms</h2>
+                                <p>Prof. Sarah Jenkins • Mon, Wed 10:00 AM</p>
+                            </div>
+                            <div>
+                                <h3>Dec 15, 2025</h3>
+                                <h3>10:00 AM - Room 302</h3>
+                            </div>
+                        </div>
+                        <div class="exam_part_2_left_blog">
+                            <div>
+                                <img src="assets/section_4_image_2.png" alt="Exam Image">
+                            </div>
+                            <div>
+                                <h2>Database Systems</h2>
+                                <p>Prof. Michael Chen • Tue, Thu 02:00 PM</p>
+                            </div>
+                            <div>
+                                <h3>Dec 18, 2025</h3>
+                                <h3>Online (Proctored)</h3>
+                            </div>
+                        </div>
+                        <div class="exam_part_2_left_blog">
+                            <div>
+                                <img src="assets/section_4_image_3.png" alt="Exam Image">
+                            </div>
+                            <div>
+                                <h2>User Interface Design</h2>
+                                <p>Prof. Emily Ross • Fri 09:00 AM</p>
+                            </div>
+                            <div>
+                                <h3>Dec 20, 2025</h3>
+                                <h3>11:59 PM - Porta</h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="exam_part_2_right">
+                        <div class="assignment_part_3">
+                            <h2>Grade Distribution</h2>
+                            <div class="assignment_part_3_circle">
+                                <div class="assignment_part_3_inner">
+                                    <h4>Evaluation</h4>
+                                    <p>Grades</p>
+                                </div>
+                            </div>
+                            <div>
+                                <h3>Grade “A” ( 8Points to 10Points )</h3>
+                                <div class="assignment_part_3_progress_bar">
+                                    <div class="assignment_part_3_progress">
+                                        <span style="width: 90%;"></span>
+                                    </div>
+                                    <div>
+                                        <h4>90%</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <h3>Grade “B” (5Points to 7Points )</h3>
+                                <div class="assignment_part_3_progress_bar">
+                                    <div class="assignment_part_3_progress">
+                                        <span style="width: 5%;"></span>
+                                    </div>
+                                    <div>
+                                        <h4>5%</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <h3>Grade “C” (1Points to 4Points )</h3>
+                                <div class="assignment_part_3_progress_bar">
+                                    <div class="assignment_part_3_progress">
+                                        <span style="width: 5%;"></span>
+                                    </div>
+                                    <div>
+                                        <h4>5%</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="assignment_part_3_bar_chart">
+                                <div class="assignment_part_3_bar b1"></div>
+                                <div class="assignment_part_3_bar b2"></div>
+                                <div class="assignment_part_3_bar b3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EXAM CONTAINER 2 ===================== -->
+    <section class="exam_container_2" id="exam-container-2">
+        <h2>Recent Grades</h2>
+        <div class="exam_container_2_blog">
+            <h2>Course</h2>
+            <h2>Evaluation Title</h2>
+            <h2>Date</h2>
+            <h2>Score</h2>
+            <h2>Grade</h2>
+        </div>
+        <div class="exam_container_2_blog">
+            <h2>Oct 01, 2024</h2>
+            <h2>Final Exam</h2>
+            <h2>Nov 28, 2025</h2>
+            <h2>92%</h2>
+            <p>A</p>
+        </div>
+        <div class="exam_container_2_blog">
+            <h2>Oct 01, 2024</h2>
+            <h2>Final Exam</h2>
+            <h2>Nov 28, 2025</h2>
+            <h2>92%</h2>
+            <p>A</p>
+        </div>
+        <div class="exam_container_2_blog">
+            <h2>Oct 01, 2024</h2>
+            <h2>Final Exam</h2>
+            <h2>Nov 28, 2025</h2>
+            <h2>92%</h2>
+            <p>A</p>
+        </div>
+        <div class="exam_container_2_blog">
+            <h2>Oct 01, 2024</h2>
+            <h2>Final Exam</h2>
+            <h2>Nov 28, 2025</h2>
+            <h2>92%</h2>
+            <p>A</p>
+        </div>
+        <div class="exam_container_2_blog">
+            <h2>Oct 01, 2024</h2>
+            <h2>Final Exam</h2>
+            <h2>Nov 28, 2025</h2>
+            <h2>92%</h2>
+            <p>A</p>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_top_parts">
+                <img src="assets/Student Management website  image link-images-11.jpg" alt="Logo" class="logo_image">
+                <h2>Edu manage</h2>
+            </div>
+            <div class="footer_top_parts">
+                <h3>EduManage</h3>
+                <h4>Modern student management system for educational institutions.</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Home</h3>
+                <h4>Dashboard</h4>
+                <h4>Contact</h4>
+                <h4>About us</h4>
+                <h4>Event</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Support</h3>
+                <h4>Help Center</h4>
+                <h4>FAQ</h4>
+                <h4>Status</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Follow Us On :</h3>
+                <div>
+                    <i class="ri-youtube-fill"></i>
+                    <i class="ri-google-fill"></i>
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="fa-brands fa-square-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <h2>© 2025 EduManage. All rights reserved.</h2>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script>
+        // HEADER ICON
+        document.addEventListener("DOMContentLoaded", function() {
+        const header_icon = document.getElementById("header-icon");
+        const header_container = document.getElementById("header-icon-container");
+        const header_closeBtn = document.getElementById("header-icon-container-close-btn");
+        header_icon.addEventListener("click", function() {
+            header_container.style.display = "block";
+        });
+        header_closeBtn.addEventListener("click", function() {
+            header_container.style.display = "none";
+        });
+        });
+
+        // HEADER IMAGE POPUP
+        const header_image = document.getElementById("header-img");
+        const header_image_popup_container = document.getElementById("header-image-popup");
+        header_image.addEventListener("click", function() {
+        if(header_image_popup_container.style.display === "none" || header_image_popup_container.style.display === "") {
+            header_image_popup_container.style.display = "flex";
+            const rect = header_image.getBoundingClientRect();
+            header_image_popup_container.style.top = rect.bottom + "px";
+            header_image_popup_container.style.left = rect.left + "px";
+        } else {
+            header_image_popup_container.style.display = "none";
+        }
+        });
+
+        // HEADER PLACEHOLDER CHANGE
+        document.addEventListener("DOMContentLoaded", function () {
+        const searchBox = document.querySelector("#section-1-placeholder-change input");
+        if (searchBox) {
+            const container = document.querySelector("#section-1-placeholder-change");
+            container.addEventListener("click", function () {
+            setTimeout(() => {
+                searchBox.placeholder = "Events Information";
+            }, 1000);
+            });
+        }
+        });
+
+        // DASHBOARD
+        document.addEventListener("DOMContentLoaded", () => {
+        const sections = {
+            dashboard1: document.getElementById("dashboard-container-1"),
+            dashboard2: document.getElementById("dashboard-container-2"),
+            attendance: document.getElementById("attendance-container"),
+            assignment: document.getElementById("assignment-container"),
+            finance: document.getElementById("finance-container"),
+            exam1: document.getElementById("exam-container"),
+            exam2: document.getElementById("exam-container-2")
+        };
+        function hideAll() {
+            Object.values(sections).forEach(sec => {
+            if (sec) sec.style.display = "none";
+            });
+        }
+        function showDashboard() {
+            hideAll();
+            sections.dashboard1.style.display = "grid";
+            sections.dashboard2.style.display = "grid";
+        }
+        function showExam() {
+            hideAll();
+            sections.exam1.style.display = "grid";
+            sections.exam2.style.display = "block";
+        }
+        function showSection(name) {
+            hideAll();
+            sections[name].style.display = "grid";
+        }
+        showDashboard();
+        document.querySelectorAll(".open-dashboard-container").forEach(btn => {
+            btn.addEventListener("click", showDashboard);
+        });
+        document.querySelectorAll(".open-attendance-container").forEach(btn => {
+            btn.addEventListener("click", () => showSection("attendance"));
+        });
+        document.querySelectorAll(".open-assignment-container").forEach(btn => {
+            btn.addEventListener("click", () => showSection("assignment"));
+        });
+        document.querySelectorAll(".open-finance-container").forEach(btn => {
+            btn.addEventListener("click", () => showSection("finance"));
+        });
+        document.querySelectorAll(".open-exam-container").forEach(btn => {
+            btn.addEventListener("click", showExam);
+        });
+        const openSection = localStorage.getItem("openSection");
+
+        if(openSection === "attendance"){
+            showSection("attendance");
+        }
+        else if(openSection === "assignment"){
+            showSection("assignment");
+        }
+        else if(openSection === "finance"){
+            showSection("finance");
+        }
+        else if(openSection === "exam"){
+            showExam();
+        }
+        else{
+            showDashboard();
+        }
+        localStorage.removeItem("openSection");
+        });
+    </script>
+</body>
+</html>

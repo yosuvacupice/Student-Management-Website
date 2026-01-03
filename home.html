@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_top">
+                <h2>Comprehensive student management system</h2>
+            </div>
+            <div class="header_bottom">
+                <div class="header_bottom_part_1">
+                    <img src="assets/Student Management website  image link-images-11.jpg" alt="Logo" class="logo_image">
+                    <h2>Edu manage</h2>
+                </div>
+                <div class="header_bottom_part_2">
+                    <div>
+                        <ul>
+                            <li><a href="home.html" class="header_link_active">Home</a></li>
+                            <li><a href="dashboard.html">Dashboard</a></li>
+                            <li><a href="course.html">Course</a></li>
+                            <li><a href="sessions.html">Sessions</a></li>
+                            <li><a href="event.html">Events</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <i class="fa-regular fa-bell" id="header-icon"></i>
+                        <div id="header-icon-container">
+                            <button id="header-icon-container-close-btn">X</button>
+                            <p>Attendance Alert: <br> "Your attendance has fallen below 75%. Please attend upcoming classes regularly."</p>
+                            <p>Event Notification: <br> "Cultural Fest 2025 registrations are now open! Join before Nov 10th."</p>
+                        </div>
+                        <i class="ri-customer-service-2-fill"></i>
+                        <div class="header_bottom_part_2_flex" id="header-img">
+                            <img src="assets/header_profile_image.jpg" alt="header profile Image">
+                            <h2>Ravi</h2>
+                            <i class="ri-arrow-down-s-fill"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ===================== HEADER IMAGE POPUP ===================== -->
+    <div class="header_image_popup" id="header-image-popup">
+        <h2>My Profile</h2>
+        <ul>
+            <li><a href="account.html"><i class="ri-account-box-line"></i>Accounts</a></li>
+            <li><a href="home.html"><i class="ri-home-7-line"></i>Home</a></li>
+            <li><a href="dashboard.html"><i class="ri-account-box-line"></i>Dashboard</a></li>
+            <li><a href="event.html"><i class="ri-calendar-event-line"></i>Events</a></li>
+            <li><a href="dashboard.html"><i class="ri-bank-line"></i>Finance</a></li>
+        </ul>
+        <button onclick="window.location.href='logout.html'">Logout</button>
+    </div>
+
+    <!-- ===================== HEADER IMAGE POPUP ===================== -->
+    <section class="section_1">
+        <div>
+            <h2>The #1 Platform for Modern Schools</h2>
+            <div class="section_1_placeholder" id="section-1-placeholder-change">
+                <input type="text" placeholder="Search Information">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+        <div class="section_1_container">
+            <div class="section_1_left">
+                <h2>Streamline Your School Management</h2>
+                <p>
+                    EduFlow provides an all-in-one solution to manage student data, track academic progress, and enhance communication between teachers, students, and parents.
+                </p>
+                <div>
+                    <button onclick="window.location.href='dashboard.html'">Go to Dashoard Now</button>
+                    <button onclick="window.location.href='contact.html'">Enquiry<i class="ri-arrow-right-long-fill"></i></button>
+                </div>
+            </div>
+            <div class="section_1_right">
+                <img src="assets/Student Management website  image link-images-0.jpg" alt="Section 1 Image" id="section-1-image-change">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SECTION 2 ===================== -->
+    <section class="section_2">
+        <h2>Powerful Features</h2>
+        <p>Everything you need to manage your institution effectively</p>
+        <div class="section_2_container">
+            <div class="section_2_blog">
+                <i class="ri-graduation-cap-line"></i>
+                <h2>Student Management</h2>
+                <p>
+                    Easily manage student profiles, enrollment, and personal information in one centralized system.
+                </p>
+            </div>
+            <div class="section_2_blog">
+                <i class="ri-government-line"></i>
+                <h2>Course Administration</h2>
+                <p>
+                    Create and manage courses, assign instructors, and track curriculum progress effortlessly.
+                </p>
+            </div>
+            <div class="section_2_blog">
+                <i class="ri-bar-chart-line"></i>
+                <h2>Performance Analytics</h2>
+                <p>
+                    Track student performance with detailed analytics and comprehensive reporting tools.
+                </p>
+            </div>
+            <div class="section_2_blog">
+                <i class="ri-time-line"></i>
+                <h2>Attendance Tracking</h2>
+                <p>
+                    Monitor student attendance with real-time tracking and automated notifications.
+                </p>
+            </div>
+            <div class="section_2_blog">
+                <i class="ri-git-repository-private-line"></i>
+                <h2>Secure & Reliable</h2>
+                <p>
+                    Enterprise-grade security ensures your data is always protected and accessible.
+                </p>
+            </div>
+            <div class="section_2_blog">
+                <i class="ri-award-fill"></i>
+                <h2>Grade Management</h2>
+                <p>
+                    Streamline grading processes with automated calculations and easy grade distribution.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SECTION 3 ===================== -->
+    <section class="section_3_container">
+        <div class="section_3_blog">
+            <div>
+                <i class="ri-government-line"></i>
+                <h4>+2 new</h4>
+            </div>
+            <div>
+                <h2>6</h2>
+                <p>Current</p>
+                <h3>Courses in Progress</h3>
+            </div>
+        </div>
+        <div class="section_3_blog">
+            <div>
+                <i class="ri-time-line"></i>
+                <h4>Total</h4>
+            </div>
+            <div>
+                <h2>85%</h2>
+                <p>Current</p>
+                <h3>Attendance Rate</h3>
+            </div>
+        </div>
+        <div class="section_3_blog">
+            <div>
+                <i class="ri-star-line"></i>
+                <h4>+0.2</h4>
+            </div>
+            <div>
+                <h2>3.8</h2>
+                <p>Current</p>
+                <h3>CGPA</h3>
+            </div>
+        </div>
+        <div class="section_3_blog">
+            <div>
+                <i class="ri-check-line"></i>
+                <h4>2 Pending</h4>
+            </div>
+            <div>
+                <h2>12</h2>
+                <p>Current</p>
+                <h3>Completed Tasks</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SECTION 4 ===================== -->
+    <section class="section_4_container">
+        <div class="section_4_part_1">
+            <div class="section_4_course_card">
+                <div>
+                    <img src="assets/section_4_image_1.png" alt="Course Image">
+                </div>
+                <div>
+                    <h3>Advanced Algorithms</h3>
+                    <p>Prof. Sarah Jenkins · Mon, Wed 10:00 AM</p>
+                    <div class="section_4_progress">
+                        <span style="width:75%"></span>
+                    </div>
+                    <small>75%</small>
+                </div>
+            </div>
+            <div class="section_4_course_card">
+                <div>
+                    <img src="assets/section_4_image_2.png" alt="Course Image">
+                </div>
+                <div>
+                    <h3>Database Systems</h3>
+                    <p>Prof. Michael Chen · Tue, Thu 02:00 PM</p>
+                    <div class="section_4_progress">
+                        <span style="width:75%"></span>
+                    </div>
+                    <small>75%</small>
+                </div>
+            </div>
+            <div class="section_4_course_card">
+                <div>
+                    <img src="assets/section_4_image_3.png" alt="Course Image">
+                </div>
+                <div>
+                    <h3>User Interface Design</h3>
+                    <p>Prof. Emily Ross · Fri 09:00 AM</p>
+                    <div class="section_4_progress">
+                        <span style="width:75%"></span>
+                    </div>
+                    <small>75%</small>
+                </div>
+            </div>
+        </div>
+        <div class="section_4_part_2">
+            <h2>Today's Schedule</h2>
+            <div class="section_4_schedule_item">
+                <span class="section_4_time section_4_green">09:00 AM - 10:30 AM</span>
+                <h4>UI Design Workshop</h4>
+                <p><i class="ri-map-pin-2-line"></i>Room 302, Design Wing</p>
+            </div>
+            <div class="section_4_schedule_item">
+                <span class="section_4_time section_4_blue">09:00 AM - 10:30 AM</span>
+                <h4>Database Lab</h4>
+                <p><i class="ri-map-pin-2-line"></i>Computer Lab 4</p>
+            </div>
+            <div class="section_4_schedule_item">
+                <span class="section_4_time section_4_gray">02:00 PM - 03:30 PM</span>
+                <h4>Lunch Break</h4>
+                <p><i class="ri-cup-line"></i>Cafeteria</p>
+            </div>
+        </div>
+        <div class="section_4_part_3">
+            <h2>Assignments Due</h2>
+            <div class="section_4_assignment">
+                <h4>Algorithm Analysis Report</h4>
+                <p>Due in 2 days</p>
+                <span class="section_4_tag section_4_red">High</span>
+            </div>
+            <button class="section_4_submit_btn">Submit now</button>
+            <div class="section_4_assignment">
+                <h4>UX Case Study</h4>
+                <p>Due in 2 days</p>
+                <span class="section_4_tag section_4_yellow">Medium</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SECTION 5 ===================== -->
+    <section class="section_5_container">
+        <div>
+            <h2>Academic Performance</h2>
+            <p>
+                Your average grades over the last semester
+            </p>
+        </div>
+    </section>
+
+    <!-- ===================== SECTION 6 ===================== -->
+    <section class="section_6_container">
+        <div class="section_6_overlay"></div>
+        <div class="section_6_flex">
+            <div>
+                <h2>10K+</h2>
+                <h2>Active Students</h2>
+            </div>
+            <div>
+                <h2>500+</h2>
+                <h2>Institutions</h2>
+            </div>
+            <div>
+                <h2>98%</h2>
+                <h2>Satisfaction Rate</h2>
+            </div>
+            <div>
+                <h2>24/7</h2>
+                <h2>Support</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SECTION 7 ===================== -->
+    <section class="section_7">
+        <h2>What Our Users Say</h2>
+        <p>Trusted by educational institutions worldwide</p>
+        <div class="section_7_container">
+            <div class="section_7_blog">
+                <div>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                </div>
+                <div>
+                    <img src="assets/Student Management website  image link-images-14.jpg" alt="Dr. Sarah Johnson">
+                </div>
+                <p>
+                    "EduManage has transformed how we handle student data. It's intuitive, powerful, and saves us countless hours every week."
+                </p>
+                <h2>Dr. Sarah Johnson</h2>
+                <h3>Dean, Springfield University</h3>
+            </div>
+            <div class="section_7_blog">
+                <div>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                </div>
+                <div>
+                    <img src="assets/Student Management website  image link-images-15.jpg" alt="Dr. Matt Henry">
+                </div>
+                <p>
+                    "The attendance tracking and grade management features are game-changers. Highly recommend for any educational institution."
+                </p>
+                <h2>Dr. Matt Henry</h2>
+                <h3>Principal, Riverside Academy</h3>
+            </div>
+            <div class="section_7_blog">
+                <div>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                </div>
+                <div>
+                    <img src="assets/Student Management website  image link-images-16.jpg" alt="Dr. James Anderson">
+                </div>
+                <p>
+                    "Outstanding support and constant improvements. EduManage grows with our needs and adapts to our workflow perfectly."
+                </p>
+                <h2>Dr. James Anderson</h2>
+                <h3>Administrator, Central College</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SECTION 8 ===================== -->
+    <section class="section_8_container">
+        <h2>Ready to Transform Your Institution?</h2>
+        <p>
+            Join thousands of institutions already using EduManage to streamline their operations.
+        </p>
+        <div>
+            <button onclick="window.location.href='dashboard.html'">Get started</button>
+        </div>
+    </section>
+
+    <!-- ===================== SECTION 9 ===================== -->
+    <section class="section_9_faq">
+        <h2 class="section_9_title">FAQ</h2>
+        <div class="section_9_item">
+            <div class="section_9_question">
+            <h3>Q1. What is EduTrack?</h3>
+            <span class="section_9_icon"><i class="ri-arrow-down-s-line"></i></span>
+            </div>
+            <div class="section_9_answer">
+            <p>
+                EduTrack is an all-in-one student management system designed to help
+                schools, colleges, and training centers manage records, attendance,
+                courses, and communication efficiently.
+            </p>
+            </div>
+        </div>
+        <div class="section_9_item">
+            <div class="section_9_question">
+            <h3>Q2. Who can use EduTrack?</h3>
+            <span class="section_9_icon"><i class="ri-arrow-down-s-line"></i></span>
+            </div>
+            <div class="section_9_answer">
+            <p>
+                EduTrack is ideal for administrators, teachers, students, and parents.
+                Each user gets a customized dashboard.
+            </p>
+            </div>
+        </div>
+        <div class="section_9_item">
+            <div class="section_9_question">
+            <h3>Q3. Is EduTrack cloud-based?</h3>
+            <span class="section_9_icon"><i class="ri-arrow-down-s-line"></i></span>
+            </div>
+            <div class="section_9_answer">
+            <p>
+                Yes, EduTrack is a fully cloud-based platform, allowing you to access data anytime, anywhere, securely.
+            </p>
+            </div>
+        </div>
+        <div class="section_9_item">
+            <div class="section_9_question">
+            <h3>Q4. Can I track attendance and grades online?</h3>
+            <span class="section_9_icon"><i class="ri-arrow-down-s-line"></i></span>
+            </div>
+            <div class="section_9_answer">
+            <p>
+                Yes, you can record attendance, upload marks, and generate report cards directly from the dashboard.
+            </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_top_parts">
+                <img src="assets/Student Management website  image link-images-11.jpg" alt="Logo" class="logo_image">
+                <h2>Edu manage</h2>
+            </div>
+            <div class="footer_top_parts">
+                <h3>EduManage</h3>
+                <h4>Modern student management system for educational institutions.</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Home</h3>
+                <h4>Dashboard</h4>
+                <h4>Contact</h4>
+                <h4>About us</h4>
+                <h4>Event</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Support</h3>
+                <h4>Help Center</h4>
+                <h4>FAQ</h4>
+                <h4>Status</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Follow Us On :</h3>
+                <div>
+                    <i class="ri-youtube-fill"></i>
+                    <i class="ri-google-fill"></i>
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="fa-brands fa-square-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <h2>© 2025 EduManage. All rights reserved.</h2>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script src="script.js"></script>
+</body>
+</html>

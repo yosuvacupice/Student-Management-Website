@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_top">
+                <h2>Comprehensive student management system</h2>
+            </div>
+            <div class="header_bottom">
+                <div class="header_bottom_part_1">
+                    <img src="assets/Student Management website  image link-images-11.jpg" alt="Logo" class="logo_image">
+                    <h2>Edu manage</h2>
+                </div>
+                <div class="header_bottom_part_2">
+                    <div>
+                        <ul>
+                            <li><a href="home.html">Home</a></li>
+                            <li><a href="dashboard.html">Dashboard</a></li>
+                            <li><a href="course.html">Course</a></li>
+                            <li><a href="sessions.html" class="header_link_active">Sessions</a></li>
+                            <li><a href="event.html">Events</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <i class="fa-regular fa-bell" id="header-icon"></i>
+                        <div id="header-icon-container">
+                            <button id="header-icon-container-close-btn">X</button>
+                            <p>Attendance Alert: <br> "Your attendance has fallen below 75%. Please attend upcoming classes regularly."</p>
+                            <p>Event Notification: <br> "Cultural Fest 2025 registrations are now open! Join before Nov 10th."</p>
+                        </div>
+                        <i class="ri-customer-service-2-fill"></i>
+                        <div class="header_bottom_part_2_flex" id="header-img">
+                            <img src="assets/header_profile_image.jpg" alt="header profile Image">
+                            <h2>Ravi</h2>
+                            <i class="ri-arrow-down-s-fill"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ===================== HEADER IMAGE POPUP ===================== -->
+    <div class="header_image_popup" id="header-image-popup">
+        <h2>My Profile</h2>
+        <ul>
+            <li><a href="account.html"><i class="ri-account-box-line"></i>Accounts</a></li>
+            <li><a href="home.html"><i class="ri-home-7-line"></i>Home</a></li>
+            <li><a href="dashboard.html"><i class="ri-account-box-line"></i>Dashboard</a></li>
+            <li><a href="event.html"><i class="ri-calendar-event-line"></i>Events</a></li>
+            <li><a href="dashboard.html"><i class="ri-bank-line"></i>Finance</a></li>
+        </ul>
+        <button onclick="window.location.href='logout.html'">Logout</button>
+    </div>
+
+    <!-- ===================== DASHBOARD CONTAINER ===================== -->
+    <section class="dashboard_container_1">
+        <div class="dashboard_container_1_left">
+            <div>
+                <h2>Edu Track</h2>
+            </div>
+            <div>
+                <button onclick="goTo('dashboard')">
+                    <i class="ri-account-box-line"></i>Dashboard
+                </button>
+            </div>
+            <div>
+                <button onclick="window.location.href='course.html'"><i class="ri-graduation-cap-line"></i>My Courses</button>
+            </div>
+            <div>
+                <button class="dashboard_container_1_active_button"><i class="ri-calendar-check-line"></i>Schedule</button>
+            </div>
+            <div>
+                <button onclick="goTo('attendance')">
+                    <i class="ri-hand-coin-line"></i>Attendance
+                </button>
+            </div>
+            <div>
+                <button onclick="goTo('assignment')">
+                    <i class="ri-pass-valid-line"></i>Assignments
+                </button>
+            </div>
+            <div>
+                <button onclick="goTo('finance')">
+                    <i class="ri-funds-box-line"></i>Finance Details
+                </button>
+            </div>
+            <div>
+                <button onclick="goTo('exam')">
+                    <i class="ri-contract-line"></i>Exam and Grades
+                </button>
+            </div>
+            <div class="dashboard_left_flex">
+                <div>
+                    <img src="assets/header_profile_image.jpg" alt="Dashboard Left Image">
+                </div>
+                <div>
+                    <h3>Mikejohn</h3>
+                    <p>Mike@gmail.com</p>
+                </div>
+            </div>
+            <div>
+                <button onclick="window.location.href='index.html'">Logout</button>
+            </div>
+        </div>
+        <!-- ===================== SESSIONS SECTION 1 RIGHT PART 1 ===================== -->
+        <div class="session_section_1_right">
+            <div class="session_section_1_right_part_1">
+                <div class="session_section_1_right_part_1_blog session_section_1_right_part_1_blog_active">
+                    <h2>Mon</h2>
+                    <p>Dec,04,12,25</p>
+                    <h3>04</h3>
+                </div>
+                <div class="session_section_1_right_part_1_blog">
+                    <h2>Tue</h2>
+                    <p>Dec,05,12,25</p>
+                    <h3>05</h3>
+                </div>
+                <div class="session_section_1_right_part_1_blog">
+                    <h2>Wed</h2>
+                    <p>Dec,06,12,25</p>
+                    <h3>06</h3>
+                </div>
+                <div class="session_section_1_right_part_1_blog">
+                    <h2>Thus</h2>
+                    <p>Dec,07,12,25</p>
+                    <h3>07</h3>
+                </div>
+                <div class="session_section_1_right_part_1_blog">
+                    <h2>Fri</h2>
+                    <p>Dec,08,12,25</p>
+                    <h3>08</h3>
+                </div>
+                <div class="session_section_1_right_part_1_blog">
+                    <h2>Sat</h2>
+                    <p>Dec,09,12,25</p>
+                    <h3>09</h3>
+                </div>
+                <div class="session_section_1_right_part_1_blog">
+                    <h2>Sun</h2>
+                    <p>Dec,10,12,25</p>
+                    <h3>10</h3>
+                </div>
+            </div>
+            <div class="session_section_1_right_part_2">
+                <div>
+                    <h2>Scedule</h2>
+                    <p>Dec,04,12,25</p>
+                    <h3>Today</h3>
+                </div>
+                <div>
+                    <h2>Monday</h2>
+                    <p>8 Sessions</p>
+                </div>
+                <div>
+                    <p>Choose Calendar</p>
+                    <h4>2024 - 2025<i class="ri-arrow-down-s-line"></i></h4>
+                </div>
+            </div>
+            <div class="session_section_1_right_part_3">
+                <div class="session_section_1_right_part_3_blog">
+                    <h3>10:00 AM - 11:30 AM</h3>
+                    <h2>UX Research Methods</h2>
+                    <p>Live Workshop with Mentor<i class="ri-video-chat-fill"></i></p>
+                    <div>
+                        <img src="assets/sessions_profile_image_1.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_2.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_3.jpg" alt="Profile Image">
+                        <h4>+2</h4>
+                    </div>
+                </div>
+                <div class="session_section_1_right_part_3_blog">
+                    <h3>10:00 AM - 11:30 AM</h3>
+                    <h2>UX Research Methods</h2>
+                    <p>Live Workshop with Mentor<i class="ri-video-chat-fill"></i></p>
+                    <div>
+                        <img src="assets/sessions_profile_image_1.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_2.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_3.jpg" alt="Profile Image">
+                        <h4>+2</h4>
+                    </div>
+                </div>
+                <div class="session_section_1_right_part_3_blog">
+                    <h3>10:00 AM - 11:30 AM</h3>
+                    <h2>UX Research Methods</h2>
+                    <p>Live Workshop with Mentor<i class="ri-video-chat-fill"></i></p>
+                    <div>
+                        <img src="assets/sessions_profile_image_1.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_2.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_3.jpg" alt="Profile Image">
+                        <h4>+2</h4>
+                    </div>
+                </div>
+                <div class="session_section_1_right_part_3_blog">
+                    <h3>10:00 AM - 11:30 AM</h3>
+                    <h2>UX Research Methods</h2>
+                    <p>Live Workshop with Mentor<i class="ri-video-chat-fill"></i></p>
+                    <div>
+                        <img src="assets/sessions_profile_image_1.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_2.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_3.jpg" alt="Profile Image">
+                        <h4>+2</h4>
+                    </div>
+                </div>
+                <div class="session_section_1_right_part_3_blog">
+                    <h3>10:00 AM - 11:30 AM</h3>
+                    <h2>UX Research Methods</h2>
+                    <p>Live Workshop with Mentor<i class="ri-video-chat-fill"></i></p>
+                    <div>
+                        <img src="assets/sessions_profile_image_1.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_2.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_3.jpg" alt="Profile Image">
+                        <h4>+2</h4>
+                    </div>
+                </div>
+                <div class="session_section_1_right_part_3_blog">
+                    <h3>10:00 AM - 11:30 AM</h3>
+                    <h2>UX Research Methods</h2>
+                    <p>Live Workshop with Mentor<i class="ri-video-chat-fill"></i></p>
+                    <div>
+                        <img src="assets/sessions_profile_image_1.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_2.jpg" alt="Profile Image">
+                        <img src="assets/sessions_profile_image_3.jpg" alt="Profile Image">
+                        <h4>+2</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_top_parts">
+                <img src="assets/Student Management website  image link-images-11.jpg" alt="Logo" class="logo_image">
+                <h2>Edu manage</h2>
+            </div>
+            <div class="footer_top_parts">
+                <h3>EduManage</h3>
+                <h4>Modern student management system for educational institutions.</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Home</h3>
+                <h4>Dashboard</h4>
+                <h4>Contact</h4>
+                <h4>About us</h4>
+                <h4>Event</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Support</h3>
+                <h4>Help Center</h4>
+                <h4>FAQ</h4>
+                <h4>Status</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Follow Us On :</h3>
+                <div>
+                    <i class="ri-youtube-fill"></i>
+                    <i class="ri-google-fill"></i>
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="fa-brands fa-square-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <h2>© 2025 EduManage. All rights reserved.</h2>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script>
+
+        // HEADER ICON
+        document.addEventListener("DOMContentLoaded", function() {
+        const header_icon = document.getElementById("header-icon");
+        const header_container = document.getElementById("header-icon-container");
+        const header_closeBtn = document.getElementById("header-icon-container-close-btn");
+        header_icon.addEventListener("click", function() {
+            header_container.style.display = "block";
+        });
+        header_closeBtn.addEventListener("click", function() {
+            header_container.style.display = "none";
+        });
+        });
+
+        // HEADER IMAGE POPUP
+        const header_image = document.getElementById("header-img");
+        const header_image_popup_container = document.getElementById("header-image-popup");
+        header_image.addEventListener("click", function() {
+        if(header_image_popup_container.style.display === "none" || header_image_popup_container.style.display === "") {
+            header_image_popup_container.style.display = "flex";
+            const rect = header_image.getBoundingClientRect();
+            header_image_popup_container.style.top = rect.bottom + "px";
+            header_image_popup_container.style.left = rect.left + "px";
+        } else {
+            header_image_popup_container.style.display = "none";
+        }
+        });
+
+        // HEADER PLACEHOLDER CHANGE
+        document.addEventListener("DOMContentLoaded", function () {
+        const searchBox = document.querySelector("#section-1-placeholder-change input");
+        if (searchBox) {
+            const container = document.querySelector("#section-1-placeholder-change");
+            container.addEventListener("click", function () {
+            setTimeout(() => {
+                searchBox.placeholder = "Events Information";
+            }, 1000);
+            });
+        }
+        });
+
+        // DASHBOARD
+        function goTo(section){
+        localStorage.setItem("openSection", section);
+        window.location.href = "dashboard.html";
+        }
+    </script>
+</body>
+</html>

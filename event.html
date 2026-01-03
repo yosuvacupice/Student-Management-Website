@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css">
+
+    <!-- ====================== CALENDAR ======================== -->
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.11/index.global.min.js"></script>
+</head>
+<body>
+    <!-- ====================== HEADER ===================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_top">
+                <h2>Comprehensive student management system</h2>
+            </div>
+            <div class="header_bottom">
+                <div class="header_bottom_part_1">
+                    <img src="assets/Student Management website  image link-images-11.jpg" alt="Logo" class="logo_image">
+                    <h2>Edu manage</h2>
+                </div>
+                <div class="header_bottom_part_2">
+                    <div>
+                        <ul>
+                            <li><a href="home.html">Home</a></li>
+                            <li><a href="dashboard.html">Dashboard</a></li>
+                            <li><a href="course.html">Course</a></li>
+                            <li><a href="sessions.html">Sessions</a></li>
+                            <li><a href="event.html" class="header_link_active">Events</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <i class="fa-regular fa-bell" id="header-icon"></i>
+                        <div id="header-icon-container">
+                            <button id="header-icon-container-close-btn">X</button>
+                            <p>Attendance Alert: <br> "Your attendance has fallen below 75%. Please attend upcoming classes regularly."</p>
+                            <p>Event Notification: <br> "Cultural Fest 2025 registrations are now open! Join before Nov 10th."</p>
+                        </div>
+                        <i class="ri-customer-service-2-fill"></i>
+                        <div class="header_bottom_part_2_flex" id="header-img">
+                            <img src="assets/header_profile_image.jpg" alt="header profile Image">
+                            <h2>Ravi</h2>
+                            <i class="ri-arrow-down-s-fill"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ===================== HEADER IMAGE POPUP ===================== -->
+    <div class="header_image_popup" id="header-image-popup">
+        <h2>My Profile</h2>
+        <ul>
+            <li><a href="account.html"><i class="ri-account-box-line"></i>Accounts</a></li>
+            <li><a href="home.html"><i class="ri-home-7-line"></i>Home</a></li>
+            <li><a href="dashboard.html"><i class="ri-account-box-line"></i>Dashboard</a></li>
+            <li><a href="event.html"><i class="ri-calendar-event-line"></i>Events</a></li>
+            <li><a href="dashboard.html"><i class="ri-bank-line"></i>Finance</a></li>
+        </ul>
+        <button onclick="window.location.href='logout.html'">Logout</button>
+    </div>
+
+    <!-- ===================== EVENT CONTAINER ===================== -->
+    <section class="event_container" id="event-container">
+        <div class="event_part_1">
+            <div class="event_part_1_blog">
+                <img src="assets/Student Management website  image link-images-5.jpg" alt="Blog Image">
+                <h2>Science Exhibition 2025</h2>
+                <p>March,14,2025</p>
+                <h3>10:00 AM - 4:00 PM</h3>
+            </div>
+            <div class="event_part_1_blog">
+                <img src="assets/Student Management website  image link-images-7.jpg" alt="Blog Image">
+                <h2>Science Exhibition 2025</h2>
+                <p>March,14,2025</p>
+                <h3>10:00 AM - 4:00 PM</h3>
+            </div>
+            <div class="event_part_1_blog">
+                <img src="assets/Student Management website  image link-images-10.jpg" alt="Blog Image">
+                <h2>Science Exhibition 2025</h2>
+                <p>March,14,2025</p>
+                <h3>10:00 AM - 4:00 PM</h3>
+            </div>
+            <div class="event_part_1_blog">
+                <img src="assets/Student Management website  image link-images-13.jpg" alt="Blog Image">
+                <h2>Science Exhibition 2025</h2>
+                <p>March,14,2025</p>
+                <h3>10:00 AM - 4:00 PM</h3>
+            </div>
+        </div>
+        <div class="event_part_2">
+            <div class="event_part_2_top">
+                <div id="calendar"></div>
+                <div class="calendar_center">
+                    <button id="open-event-container-1">view All Events</button>
+                </div>
+            </div>
+            <div class="event_part_2_bottom">
+                <img src="assets/Student Management website  image link-images-17.jpg" alt="Blog Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EVENTS CONTAINER 1 ===================== -->
+    <section class="event_container_1" id="event-container-1">
+        <div class="event_container_1_content">
+            <h2>Upcoming Events</h2>
+            <div class="event_container_1_blog">
+                <div>
+                    <img src="assets/Student Management website  image link-images-5.jpg" alt="Science Exhibition 2025">
+                </div>
+                <div>
+                    <h2>Science Exhibition 2025</h2>
+                    <p>March,14,2025</p>
+                    <h3>10:00 AM - 4:00 PM</h3>
+                </div>
+            </div>
+            <div class="event_container_1_blog">
+                <div>
+                    <img src="assets/Student Management website  image link-images-7.jpg" alt="Cultural Fest 2025">
+                </div>
+                <div>
+                    <h2>Cultural Fest 2025</h2>
+                    <p>March,14,2025</p>
+                    <h3>10:00 AM - 4:00 PM</h3>
+                </div>
+            </div>
+            <h2>Past Events</h2>
+            <div class="event_container_1_blog">
+                <div>
+                    <img src="assets/Student Management website  image link-images-10.jpg" alt="Parents - Teacher Meeting 2025">
+                </div>
+                <div>
+                    <h2>Parents - Teacher Meeting 2025</h2>
+                    <p>March,14,2025</p>
+                    <h3>10:00 AM - 4:00 PM</h3>
+                </div>
+            </div>
+            <div class="event_container_1_blog">
+                <div>
+                    <img src="assets/Student Management website  image link-images-13.jpg" alt="Sports Day 2025">
+                </div>
+                <div>
+                    <h2>Sports Day 2025</h2>
+                    <p>March,14,2025</p>
+                    <h3>10:00 AM - 4:00 PM</h3>
+                </div>
+            </div>
+            <h2>Workshops & Seminars:</h2>
+            <div class="event_container_1_blog">
+                <div>
+                    <img src="assets/Student Management website  image link-images-6.jpg" alt="Career & Skill Development">
+                </div>
+                <div>
+                    <h2>Career & Skill Development</h2>
+                    <p>March,14,2025</p>
+                    <h3>10:00 AM - 4:00 PM</h3>
+                </div>
+            </div>
+            <div class="event_container_1_blog">
+                <div>
+                    <img src="assets/Student Management website  image link-images-8.jpg" alt="UI/UX & Graphic Design">
+                </div>
+                <div>
+                    <h2>UI/UX & Graphic Design</h2>
+                    <p>March,14,2025</p>
+                    <h3>10:00 AM - 4:00 PM</h3>
+                </div>
+            </div>
+            <h2>Competitions:</h2>
+            <div class="event_container_1_blog">
+                <div>
+                    <img src="assets/Student Management website  image link-images-12.jpg" alt="Quiz Competition 2025">
+                </div>
+                <div>
+                    <h2>Quiz Competition 2025</h2>
+                    <p>March,14,2025</p>
+                    <h3>10:00 AM - 4:00 PM</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_top_parts">
+                <img src="assets/Student Management website  image link-images-11.jpg" alt="Logo" class="logo_image">
+                <h2>Edu manage</h2>
+            </div>
+            <div class="footer_top_parts">
+                <h3>EduManage</h3>
+                <h4>Modern student management system for educational institutions.</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Home</h3>
+                <h4>Dashboard</h4>
+                <h4>Contact</h4>
+                <h4>About us</h4>
+                <h4>Event</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Support</h3>
+                <h4>Help Center</h4>
+                <h4>FAQ</h4>
+                <h4>Status</h4>
+            </div>
+            <div class="footer_top_parts">
+                <h3>Follow Us On :</h3>
+                <div>
+                    <i class="ri-youtube-fill"></i>
+                    <i class="ri-google-fill"></i>
+                    <i class="ri-facebook-circle-fill"></i>
+                    <i class="fa-brands fa-square-twitter"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <h2>© 2025 EduManage. All rights reserved.</h2>
+        </div>
+    </footer>
+
+    <!-- ===================== JAVASCRIPT ===================== -->
+    <script>
+        // HEADER ICON
+        document.addEventListener("DOMContentLoaded", function() {
+        const header_icon = document.getElementById("header-icon");
+        const header_container = document.getElementById("header-icon-container");
+        const header_closeBtn = document.getElementById("header-icon-container-close-btn");
+        header_icon.addEventListener("click", function() {
+            header_container.style.display = "block";
+        });
+        header_closeBtn.addEventListener("click", function() {
+            header_container.style.display = "none";
+        });
+        });
+
+        // HEADER IMAGE POPUP
+        const header_image = document.getElementById("header-img");
+        const header_image_popup_container = document.getElementById("header-image-popup");
+        header_image.addEventListener("click", function() {
+        if(header_image_popup_container.style.display === "none" || header_image_popup_container.style.display === "") {
+            header_image_popup_container.style.display = "flex";
+            const rect = header_image.getBoundingClientRect();
+            header_image_popup_container.style.top = rect.bottom + "px";
+            header_image_popup_container.style.left = rect.left + "px";
+        } else {
+            header_image_popup_container.style.display = "none";
+        }
+        });
+
+        // HEADER PLACEHOLDER CHANGE
+        document.addEventListener("DOMContentLoaded", function () {
+        const searchBox = document.querySelector("#section-1-placeholder-change input");
+        if (searchBox) {
+            const container = document.querySelector("#section-1-placeholder-change");
+            container.addEventListener("click", function () {
+            setTimeout(() => {
+                searchBox.placeholder = "Events Information";
+            }, 1000);
+            });
+        }
+        });
+                
+        // CALENDAR
+        document.addEventListener('DOMContentLoaded', function () {
+        var calendarEl = document.getElementById('calendar');
+        var calendar = new FullCalendar.Calendar(calendarEl, {
+            initialView: 'dayGridMonth',
+            headerToolbar: {
+            left: 'prev,next',
+            center: 'title',
+            right: ''
+            },
+            height: 'auto',
+        });
+
+        calendar.render();
+        });
+
+        // EVENT
+        document.getElementById("open-event-container-1")
+        .addEventListener("click", function () {
+            document.getElementById("event-container").style.display = "none";
+            document.getElementById("event-container-1").style.display = "block";
+        });
+    </script>
+</body>
+</html>
